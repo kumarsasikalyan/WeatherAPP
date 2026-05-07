@@ -38,7 +38,6 @@ COPY --from=build --chown=openmeteo:openmeteo /build/Public /app/Public
 
 # Attach a volumne
 RUN mkdir /app/data && chown openmeteo:openmeteo /app/data
-VOLUME /app/data
 
 # Ensure all further commands run as the openmeteo user
 USER openmeteo:openmeteo
